@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-banner-slider",
+  "description": "Create unlimited banner sliders with full admin control Compatible with Hyv\u00e4 (Alpine/Tailwind) and Luma/Blank themes Supports images, mobile images, text, buttons, and links Autoplay, arrows, dots, timing, and responsive settings Smooth crossfade transitions with modern UI Clean CRUD admin interface for sliders and banners",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/magento-2-banner-slider-extension-hyva-luma-compatible-toweringmedia",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/magento-2-banner-slider-extension-hyva-luma-compatible-toweringmedia",
+    "source": "https://github.com/Toweringmedia-extensions/module-banner-slider"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
